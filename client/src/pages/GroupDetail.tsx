@@ -298,7 +298,7 @@ export const GroupDetail: React.FC = () => {
         <div className="space-y-2">
           <div className="flex items-center gap-3 flex-wrap">
             <span className="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-[#1f6337] text-white border border-emerald-800/60 shadow-xs">
-              {formatShortGroupCode(group.groupCode) || 'GRP-?'} &bull; {Number(group.groupCode) >= 9000 ? 'Business Loan' : `Cycle ${group.cycle} ${group.cycle === 1 ? '(Fresh)' : '(Renewal)'}`}
+              {formatShortGroupCode(group.groupCode) || 'GRP-?'} &bull; {Number(group.groupCode) >= 90000 ? 'Business Loan' : `Cycle ${group.cycle} ${group.cycle === 1 ? '(Fresh)' : '(Renewal)'}`}
             </span>
             <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full ${
               group.status === 'LIVE' 

@@ -507,7 +507,7 @@ router.post('/', requirePagePermission('groups', 'EDIT'), async (req: Request, r
     const counterId = `groupCode_${String(branchId)}`;
     const existingCounter = await Counter.findById(counterId);
     if (!existingCounter) {
-      const highestGroup = await Group.findOne({ branchId, groupCode: { $lt: 9000 } }).sort({ groupCode: -1 }).lean();
+      const highestGroup = await Group.findOne({ branchId, groupCode: { $lt: 90000 } }).sort({ groupCode: -1 }).lean();
       await Counter.updateOne(
         { _id: counterId },
         { $setOnInsert: { seq: highestGroup ? highestGroup.groupCode : 0 } },

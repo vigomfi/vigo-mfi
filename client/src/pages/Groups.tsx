@@ -469,7 +469,7 @@ export const Groups: React.FC = () => {
           masonryColumns.map((colGroups, colIdx) => (
             <div key={`grp-col-${colIdx}`} className="flex flex-col gap-4">
               {colGroups.map((g: any) => {
-            const isBusinessLoanGroup = Number(g.groupCode) >= 9000;
+            const isBusinessLoanGroup = Number(g.groupCode) >= 90000;
             const isExpanded = Boolean(expandedGroupIds[g._id]);
             return (
             <div

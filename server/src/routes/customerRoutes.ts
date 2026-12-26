@@ -782,7 +782,7 @@ router.get('/export', requirePagePermission('customers', 'EDIT'), async (req: Re
       const prin = loan ? Number(loan.principal || 0) : 0;
       const grp = c.activeGroupId;
       const grpCode = grp?.groupCode;
-      const isBl = grpCode !== undefined && grpCode !== null && Number(grpCode) >= 9000;
+      const isBl = grpCode !== undefined && grpCode !== null && Number(grpCode) >= 90000;
       const shortGrpCode = formatShortGroupCode(grpCode);
       const groupCodeTag = shortGrpCode ? `${isBl ? 'BL • ' : ''}${shortGrpCode}` : '';
       const cycleNum = loan?.cycleNumber ?? loan?.cycle ?? '';

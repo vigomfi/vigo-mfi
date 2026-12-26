@@ -482,7 +482,7 @@ export const CustomerDetail: React.FC = () => {
                 {customer.activeGroupId.name}
               </Link>
               <div className="flex items-center md:justify-end gap-1.5 mt-0.5 flex-wrap">
-                {Number(customer.activeGroupId.groupCode) >= 9000 && (
+                {Number(customer.activeGroupId.groupCode) >= 90000 && (
                   <span className="px-1.5 py-0.2 rounded text-[9px] font-black uppercase bg-indigo-100 text-indigo-800">
                     BL
                   </span>

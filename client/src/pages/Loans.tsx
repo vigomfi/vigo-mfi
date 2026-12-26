@@ -919,13 +919,13 @@ export const Loans: React.FC = () => {
     return `CUST-${String(nextVal).padStart(4, '0')}`;
   }, [customers]);
 
-  // Next sequential Group No (skip synthetic 9000+ BL placeholder codes)
+  // Next sequential Group No (skip synthetic 90000+ BL placeholder codes)
   const nextGroupNo = React.useMemo(() => {
     let maxCode = 0;
     if (groups && groups.length > 0) {
       for (const g of groups) {
         const code = typeof g.groupCode === 'number' ? g.groupCode : parseInt(String(g.groupCode).replace(/\D/g, ''), 10);
-        if (!isNaN(code) && code > 0 && code < 9000 && code > maxCode) {
+        if (!isNaN(code) && code > 0 && code < 90000 && code > maxCode) {
           maxCode = code;
         }
       }

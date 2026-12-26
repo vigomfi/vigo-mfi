@@ -2450,7 +2450,7 @@ router.post('/create-manager-loan', requirePagePermission('loans', 'EDIT'), asyn
           cycle: 1,
           status: 'LIVE'
         });
-        if (gCode > 0 && gCode < 9000) {
+        if (gCode > 0 && gCode < 90000) {
           await Counter.updateOne(
             { _id: `groupCode_${String(branchId)}` },
             { $max: { seq: gCode } },
